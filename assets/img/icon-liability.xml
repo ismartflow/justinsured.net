@@ -1,0 +1,8 @@
+<svg width="160" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .text { font: 600 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .primary { fill: #0EA5E9; }
+    .secondary { fill: #0f172a; }
+  </style>
+  <text x="0" y="24" class="text secondary">Just<tspan class="primary">Insure</tspan></text>
+</svg>
